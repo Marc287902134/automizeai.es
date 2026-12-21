@@ -32,7 +32,44 @@
                             ctaHover: '#0040CC',
                         }
                     }
-                }
+                }        <!-- CTA FINAL DE CIERRE -->
+        <section class="text-center border-t border-gray-200 pt-16">
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight mb-8">
+                Si tienes 3 o más personas haciendo tareas repetitivas entre sistemas, hablemos 15 minutos.
+            </h2>
+            <div class="flex flex-col items-center">
+                <a href="https://calendly.com" target="_blank" rel="noopener noreferrer" class="inline-block w-full sm:w-auto text-center bg-brand-cta hover:bg-brand-ctaHover text-white font-bold text-lg px-8 py-4 rounded-md transition-all shadow-md hover:shadow-lg">
+                    Agendar llamada de diagnóstico gratuita (15 min) &rarr;
+                </a>
+                <p class="mt-4 text-sm text-gray-600">
+                    ¿Prefieres hablar directamente? Llámanos o escríbenos al <a href="tel:+34603042767" class="font-bold text-brand-dark hover:text-brand-cta underline">+34 603 042 767</a>
+                </p>
+                <p class="mt-2 text-xs text-gray-500">
+                    Plazas limitadas. Hablamos directamente con responsables con capacidad de decisión.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER MINIMALISTA -->
+    <footer class="bg-white border-t border-gray-200 mt-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between text-sm text-gray-500">
+            <div class="mb-4 sm:mb-0">
+                &copy; 2026 AutomizeAI. Todos los derechos reservados.
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-6">
+                <a href="/aviso-legal/" class="hover:text-brand-dark transition-colors">Aviso legal</a>
+                <a href="/politica-privacidad/" class="hover:text-brand-dark transition-colors">Política de privacidad</a>
+                <a href="tel:+34603042767" class="font-medium text-brand-dark hover:text-brand-cta transition-colors">+34 603 042 767</a>
+                <a href="mailto:administracion@automizeai.es" class="hover:text-brand-dark transition-colors">administracion@automizeai.es</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
             }
         }
     </script>
@@ -48,9 +85,52 @@
         details[open] summary ~ * { animation: fadeIn 0.2s ease-in-out; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
     </style>
-</head>
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
 
+    <!-- PEGA AQUÍ EL BLOQUE 1 (Datos Estructurados Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://automizeai.es",
+          "name": "AutomizeAI",
+          "url": "https://automizeai.es",
+          "email": "administracion@automizeai.es",
+          "telephone": "+34603042767",
+          "areaServed": { "@type": "Country", "name": "España" },
+          "founder": [
+            { "@type": "Person", "name": "Marc Pérez" },
+            { "@type": "Person", "name": "Alik Karapetyan" },
+            { "@type": "Person", "name": "Mario Casas" }
+          ],
+          "knowsAbout": ["Automatización de procesos", "Integración de ERP y CRM", "Holded", "Sage", "SAP", "Odoo", "HubSpot", "Salesforce"],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "telephone": "+34603042767",
+            "email": "administracion@automizeai.es",
+            "availableLanguage": "es",
+            "areaServed": "ES"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://automizeai.es",
+          "name": "Automatización de procesos con integración ERP y CRM",
+          "serviceType": "Automatización de procesos empresariales",
+          "provider": { "@id": "https://automizeai.es" },
+          "areaServed": { "@type": "Country", "name": "España" }
+        }
+      ]
+    }
+    </script>
+
+</head>
 <body class="bg-brand-light text-brand-dark font-sans antialiased selection:bg-slate-900 selection:text-white">
+
 
     <!-- HEADER STICKY CON BACKDROP BLUR -->
     <header class="sticky top-0 z-40 w-full border-b border-gray-200 bg-white/95 backdrop-blur">
